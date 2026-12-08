@@ -5,13 +5,11 @@ class Solution(object):
         :rtype: int
         """
         total=sum(nums)
+        lsum=0
+       
         for i in range(len(nums)):
-            if i<=len(nums)//2:
-                lsum=sum(nums[:i])
-                rsum=total-lsum-nums[i]
-            else:
-                rsum=sum(nums[i+1:])
-                lsum=total-rsum-nums[i]
+            rsum=total-lsum-nums[i]
             if lsum==rsum:
                 return i
+            lsum+=nums[i]
         return -1
