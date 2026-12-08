@@ -6,8 +6,12 @@ class Solution(object):
         """
         total=sum(nums)
         for i in range(len(nums)):
-            lsum=sum(nums[:i])
-            rsum=total-lsum-nums[i]
+            if i<=len(nums)//2:
+                lsum=sum(nums[:i])
+                rsum=total-lsum-nums[i]
+            else:
+                rsum=sum(nums[i+1:])
+                lsum=total-rsum-nums[i]
             if lsum==rsum:
                 return i
         return -1
