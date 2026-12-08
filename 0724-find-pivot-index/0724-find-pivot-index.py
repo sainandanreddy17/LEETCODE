@@ -4,7 +4,10 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
+        total=sum(nums)
         for i in range(len(nums)):
-            if sum(nums[:i]) == sum(nums[i+1:]):
+            lsum=sum(nums[:i])
+            rsum=total-lsum-nums[i]
+            if lsum==rsum:
                 return i
         return -1
