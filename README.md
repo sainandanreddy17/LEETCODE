@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/sainandanreddy17/LEETCODE/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/sainandanreddy17/LEETCODE/tree/master/0219-contains-duplicate-ii) |
+| [0414-third-maximum-number](https://github.com/sainandanreddy17/LEETCODE/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/sainandanreddy17/LEETCODE/tree/master/0485-max-consecutive-ones) |
 | [0605-can-place-flowers](https://github.com/sainandanreddy17/LEETCODE/tree/master/0605-can-place-flowers) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sainandanreddy17/LEETCODE/tree/master/0169-majority-element) |
+| [0414-third-maximum-number](https://github.com/sainandanreddy17/LEETCODE/tree/master/0414-third-maximum-number) |
 ## Counting
 |  |
 | ------- |
