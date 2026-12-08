@@ -6,5 +6,7 @@ class Solution(object):
         """
         d={}
         for i in nums:
-            d[i]=d.get(i,0)+1
+            if i not in d:
+                d[i]=0
+            d[i]+=1
         return max(d, key=d.get)
