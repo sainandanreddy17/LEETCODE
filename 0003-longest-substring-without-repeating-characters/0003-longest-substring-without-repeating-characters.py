@@ -1,16 +1,15 @@
 class Solution(object):
     def lengthOfLongestSubstring(self, s):
         left = 0
-        longest = 0
-        d = {}
+        l=[]
+        maxlen=0
 
         for right in range(len(s)):
-            d[s[right]] = d.get(s[right], 0) + 1
+            while s[right] in l:
+                l.remove(s[left])
+                left+=1
+            l.append(s[right])
+            length=right-left+1
+            maxlen=max(maxlen,length)
 
-            while d[s[right]] > 1:
-                d[s[left]] -= 1
-                left += 1
-
-            longest = max(longest, right - left + 1)
-
-        return longest
+        return maxlen
