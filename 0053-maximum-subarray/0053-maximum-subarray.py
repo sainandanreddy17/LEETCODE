@@ -4,11 +4,11 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        curr=float('-inf')
-        sumi=0
-        for i in range(len(nums)):
-            sumi+=nums[i]
-            curr=max(curr,sumi)
-            if sumi<0:
-                sumi=0
-        return curr
+        curr=maxi=nums[0]
+        for i in range(1,len(nums)):
+            if nums[i]>curr+nums[i]:
+                curr=nums[i]
+            else:
+                curr+=nums[i]
+            maxi=max(curr,maxi)
+        return maxi
