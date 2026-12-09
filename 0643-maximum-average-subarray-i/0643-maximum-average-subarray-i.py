@@ -6,15 +6,11 @@ class Solution(object):
         :rtype: float
         """
         left=0
-        avg=0
-        maxavg=float('-inf')
-        total=sum(nums[:k])
-        avg=maxavg=float(total/float(k))
+        s=sum(nums[:k])
+        maxsum=s
         for right in range(k,len(nums)):
-            total+=nums[right]
-            total-=nums[left]
+            s+=nums[right]
+            s-=nums[left]
             left+=1
-            avg=(float(total/float(k)))
-            if avg>maxavg:
-                maxavg=avg
-        return maxavg
+            maxsum=max(s,maxsum)
+        return maxsum/float(k)
