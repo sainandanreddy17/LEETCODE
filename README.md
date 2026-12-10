@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/sainandanreddy17/LEETCODE/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/sainandanreddy17/LEETCODE/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/sainandanreddy17/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/sainandanreddy17/LEETCODE/tree/master/0169-majority-element) |
@@ -75,10 +76,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/sainandanreddy17/LEETCODE/tree/master/0011-container-with-most-water) |
 | [0605-can-place-flowers](https://github.com/sainandanreddy17/LEETCODE/tree/master/0605-can-place-flowers) |
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/sainandanreddy17/LEETCODE/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/sainandanreddy17/LEETCODE/tree/master/0027-remove-element) |
 ## String
 |  |
