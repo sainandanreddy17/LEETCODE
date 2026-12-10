@@ -5,16 +5,16 @@ class Solution(object):
         :rtype: int
         """
        
-        minpro=nums[0]
-        maxpro=nums[0]
+        mini=nums[0]
+        maxi=nums[0]
 
         ans=nums[0]
 
         for i in range(1,len(nums)):
             if  nums[i]<0:
-                maxpro,minpro=minpro,maxpro
-            maxpro=max(nums[i],nums[i]*maxpro)
-            minpro=min(nums[i],nums[i]*minpro)
+                maxi,mini=mini,maxi
+            maxi=max(nums[i],nums[i]*maxi)
+            mini=min(nums[i],nums[i]*mini)
 
-            ans=max(ans,maxpro)
+            ans=max(ans,maxi)
         return ans
