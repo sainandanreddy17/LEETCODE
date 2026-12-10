@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/sainandanreddy17/LEETCODE/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/sainandanreddy17/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/sainandanreddy17/LEETCODE/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/sainandanreddy17/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/sainandanreddy17/LEETCODE/tree/master/0219-contains-duplicate-ii) |
 | [0414-third-maximum-number](https://github.com/sainandanreddy17/LEETCODE/tree/master/0414-third-maximum-number) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/sainandanreddy17/LEETCODE/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/sainandanreddy17/LEETCODE/tree/master/0027-remove-element) |
+| [0189-rotate-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/0189-rotate-array) |
 ## String
 |  |
 | ------- |
@@ -102,4 +104,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
+## Math
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
