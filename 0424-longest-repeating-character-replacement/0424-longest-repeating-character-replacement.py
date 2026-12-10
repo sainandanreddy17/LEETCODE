@@ -8,7 +8,7 @@ class Solution(object):
         l=0
         d={}
         maxfreq=0
-        res=0
+        maxlen=0
         for r in range(len(s)):
             d[s[r]]=d.get(s[r],0)+1
             maxfreq=max(maxfreq,d[s[r]])
@@ -16,5 +16,5 @@ class Solution(object):
                 d[s[l]]-=1
                 l+=1
 
-            res=max(res,r-l+1)
-        return res
+            maxlen=max(maxlen,r-l+1)
+        return maxlen
