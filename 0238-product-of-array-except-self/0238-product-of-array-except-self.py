@@ -4,26 +4,19 @@ class Solution(object):
         :type nums: List[int]
         :rtype: List[int]
         """
+        prefix=1
+        suffix=1
         n=len(nums)
-        prepro=[1]*n
-        if nums.count(0)>1:
-            return [0]*n
-        elif nums.count(0)==1:
-            idx=nums.index(0)
-            nums[idx]=1
-            for i in range(1,len(nums)):
-                nums[i]*=nums[i-1]
-            val=nums[n-1]
-            prepro=[0]*n
-            prepro[idx]=val
-            return prepro
-        else:
-            arr=nums[:]
-            for i in range(1,n):
-                nums[i]*=nums[i-1]
-            for i in range(n):
-                prepro[i]=nums[n-1]//arr[i]
-            return prepro
+        ans=[1]*n
+        ans[0]=nums[0]
         
-
-            
+        for i in range(1,n+1):
+            ans[i-1]=prefix
+            prefix*=nums[i-1]
+        print(ans)
+        
+        for i in range(n-1,-1,-1):
+            ans[i]*=suffix
+            suffix*=nums[i]
+        print(ans)
+        return ans
