@@ -10,7 +10,8 @@ class Solution(object):
         start=intervals[0][0]
         end=intervals[0][1]
         res=[]
-        for i in range(1,len(intervals)):
+        n=len(intervals)
+        for i in range(1,n):
             if end>=intervals[i][0]:
                 end=max(end,intervals[i][1])
             else:
