@@ -4,4 +4,10 @@ class Solution(object):
         :type address: str
         :rtype: str
         """
-        return address.replace(".","[.]")
+        s=""
+        for i in address:
+            if i==".":
+                s+="[.]"
+            else:
+                s+=i
+        return s
