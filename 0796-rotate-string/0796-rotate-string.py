@@ -7,7 +7,7 @@ class Solution(object):
         """
         if len(s)!=len(goal):
             return False
-        for k in range(len(s)):
-            if s[k:]+s[:k] == goal:
-                return True
+        s=s+s
+        if goal in s:
+            return True
         return False
