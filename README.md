@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/sainandanreddy17/LEETCODE/tree/master/1672-richest-customer-wealth) |
 | [1816-truncate-sentence](https://github.com/sainandanreddy17/LEETCODE/tree/master/1816-truncate-sentence) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/sainandanreddy17/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2295-replace-elements-in-an-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2678-number-of-senior-citizens](https://github.com/sainandanreddy17/LEETCODE/tree/master/2678-number-of-senior-citizens) |
 ## Matrix
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1108-defanging-an-ip-address](https://github.com/sainandanreddy17/LEETCODE/tree/master/1108-defanging-an-ip-address) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sainandanreddy17/LEETCODE/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1816-truncate-sentence](https://github.com/sainandanreddy17/LEETCODE/tree/master/1816-truncate-sentence) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/sainandanreddy17/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2678-number-of-senior-citizens](https://github.com/sainandanreddy17/LEETCODE/tree/master/2678-number-of-senior-citizens) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/sainandanreddy17/LEETCODE/tree/master/2710-remove-trailing-zeros-from-a-string) |
 ## Dynamic Programming
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sainandanreddy17/LEETCODE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/sainandanreddy17/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Z Algorithm
 |  |
 | ------- |
