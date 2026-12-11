@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/sainandanreddy17/LEETCODE/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1480-running-sum-of-1d-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/sainandanreddy17/LEETCODE/tree/master/1672-richest-customer-wealth) |
+| [1816-truncate-sentence](https://github.com/sainandanreddy17/LEETCODE/tree/master/1816-truncate-sentence) |
 | [2295-replace-elements-in-an-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2678-number-of-senior-citizens](https://github.com/sainandanreddy17/LEETCODE/tree/master/2678-number-of-senior-citizens) |
 ## Matrix
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/sainandanreddy17/LEETCODE/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/sainandanreddy17/LEETCODE/tree/master/1108-defanging-an-ip-address) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sainandanreddy17/LEETCODE/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1816-truncate-sentence](https://github.com/sainandanreddy17/LEETCODE/tree/master/1816-truncate-sentence) |
 | [2678-number-of-senior-citizens](https://github.com/sainandanreddy17/LEETCODE/tree/master/2678-number-of-senior-citizens) |
 ## Dynamic Programming
 |  |
