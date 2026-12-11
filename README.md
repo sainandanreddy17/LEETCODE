@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/sainandanreddy17/LEETCODE/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/0189-rotate-array) |
 ## Quicksort
 |  |
@@ -143,4 +144,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/sainandanreddy17/LEETCODE/tree/master/0918-maximum-sum-circular-subarray) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/sainandanreddy17/LEETCODE/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
