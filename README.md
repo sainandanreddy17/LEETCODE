@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1528-shuffle-string](https://github.com/sainandanreddy17/LEETCODE/tree/master/1528-shuffle-string) |
 | [1672-richest-customer-wealth](https://github.com/sainandanreddy17/LEETCODE/tree/master/1672-richest-customer-wealth) |
 | [1816-truncate-sentence](https://github.com/sainandanreddy17/LEETCODE/tree/master/1816-truncate-sentence) |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sainandanreddy17/LEETCODE/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/sainandanreddy17/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2295-replace-elements-in-an-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2678-number-of-senior-citizens](https://github.com/sainandanreddy17/LEETCODE/tree/master/2678-number-of-senior-citizens) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/sainandanreddy17/LEETCODE/tree/master/1768-merge-strings-alternately) |
 | [1816-truncate-sentence](https://github.com/sainandanreddy17/LEETCODE/tree/master/1816-truncate-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/sainandanreddy17/LEETCODE/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sainandanreddy17/LEETCODE/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/sainandanreddy17/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2299-strong-password-checker-ii](https://github.com/sainandanreddy17/LEETCODE/tree/master/2299-strong-password-checker-ii) |
 | [2490-circular-sentence](https://github.com/sainandanreddy17/LEETCODE/tree/master/2490-circular-sentence) |
