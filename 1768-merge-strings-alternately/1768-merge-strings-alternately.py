@@ -8,8 +8,7 @@ class Solution(object):
         ans=""
         minlen=min(len(word1),len(word2))
         for i in range(minlen):
-            ans+=word1[i]
-            ans+=word2[i]
+            ans=ans+word1[i]+word2[i]
         ans+=word1[minlen:]
         ans+=word2[minlen:]
         return ans
