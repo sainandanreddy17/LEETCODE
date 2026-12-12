@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sainandanreddy17/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/sainandanreddy17/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/sainandanreddy17/LEETCODE/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/sainandanreddy17/LEETCODE/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/sainandanreddy17/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sainandanreddy17/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/sainandanreddy17/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sainandanreddy17/LEETCODE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/sainandanreddy17/LEETCODE/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/sainandanreddy17/LEETCODE/tree/master/0344-reverse-string) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/sainandanreddy17/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/sainandanreddy17/LEETCODE/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/sainandanreddy17/LEETCODE/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/0189-rotate-array) |
