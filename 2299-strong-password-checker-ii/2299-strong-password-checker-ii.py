@@ -15,11 +15,11 @@ class Solution(object):
         for i in range(n):
             if password[i].islower():
                 lower=True
-            if password[i].isupper():
+            elif password[i].isupper():
                 upper=True
-            if password[i].isdigit():
+            elif password[i].isdigit():
                 digit=True
-            if password[i] in "!@#$%^&*()-+":
+            elif password[i] in "!@#$%^&*()-+":
                 spch=True
             if i<n-1:
                 if password[i]==password[i+1]:
