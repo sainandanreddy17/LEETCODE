@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/sainandanreddy17/LEETCODE/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/sainandanreddy17/LEETCODE/tree/master/0344-reverse-string) |
+| [1768-merge-strings-alternately](https://github.com/sainandanreddy17/LEETCODE/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
 | ------- |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1108-defanging-an-ip-address](https://github.com/sainandanreddy17/LEETCODE/tree/master/1108-defanging-an-ip-address) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sainandanreddy17/LEETCODE/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1528-shuffle-string](https://github.com/sainandanreddy17/LEETCODE/tree/master/1528-shuffle-string) |
+| [1768-merge-strings-alternately](https://github.com/sainandanreddy17/LEETCODE/tree/master/1768-merge-strings-alternately) |
 | [1816-truncate-sentence](https://github.com/sainandanreddy17/LEETCODE/tree/master/1816-truncate-sentence) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/sainandanreddy17/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2299-strong-password-checker-ii](https://github.com/sainandanreddy17/LEETCODE/tree/master/2299-strong-password-checker-ii) |
