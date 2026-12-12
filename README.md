@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1816-truncate-sentence](https://github.com/sainandanreddy17/LEETCODE/tree/master/1816-truncate-sentence) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/sainandanreddy17/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2299-strong-password-checker-ii](https://github.com/sainandanreddy17/LEETCODE/tree/master/2299-strong-password-checker-ii) |
+| [2490-circular-sentence](https://github.com/sainandanreddy17/LEETCODE/tree/master/2490-circular-sentence) |
 | [2678-number-of-senior-citizens](https://github.com/sainandanreddy17/LEETCODE/tree/master/2678-number-of-senior-citizens) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/sainandanreddy17/LEETCODE/tree/master/2710-remove-trailing-zeros-from-a-string) |
 ## Dynamic Programming
