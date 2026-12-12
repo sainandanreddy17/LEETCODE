@@ -10,9 +10,6 @@ class Solution(object):
         for i in range(minlen):
             ans+=word1[i]
             ans+=word2[i]
-        if len(word1)==len(word2):
-            return ans
-        if len(word1)==minlen:
-            return ans+word2[minlen:]
-        else:
-            return ans+word1[minlen:]
+        ans+=word1[minlen:]
+        ans+=word2[minlen:]
+        return ans
