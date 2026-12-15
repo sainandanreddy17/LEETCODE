@@ -9,9 +9,31 @@ class Solution(object):
         :type head: Optional[ListNode]
         :rtype: bool
         """
-        li=[]
-        temp=head
-        while temp:
-            li.append(temp.val)
-            temp=temp.next
-        return li==li[::-1]
+        slow = head
+        fast = head
+
+        while fast and fast.next:
+            slow = slow.next
+            fast = fast.next.next
+
+        prev = None
+        cur = slow
+
+        while cur:
+            nextNode = cur.next
+            cur.next = prev
+            prev = cur
+            cur = nextNode
+
+        firsthalf = head
+        secondhalf = prev
+
+        while secondhalf:
+            if firsthalf.val != secondhalf.val:
+                return False
+
+            firsthalf = firsthalf.next
+            secondhalf = secondhalf.next
+
+
+        return True
