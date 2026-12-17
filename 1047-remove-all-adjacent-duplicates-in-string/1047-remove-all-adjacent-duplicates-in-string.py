@@ -5,19 +5,10 @@ class Solution(object):
         :rtype: str
         """
         stack=[]
-        top=""
         for i in s:
-            if len(stack)==0:
-                stack.append(i)
-                top=i
+            if stack and stack[-1]==i:
+                stack.pop()
+                
             else:
-                if i==top:
-                    stack.pop()
-                    if len(stack)==0:
-                        top=""
-                    else:
-                        top=stack[-1]
-                else:
-                    stack.append(i)
-                    top=i
+                stack.append(i)
         return "".join(stack)
