@@ -14,9 +14,7 @@ class Solution(object):
                 return "".join(stack)+"".join(word[i+1:])
             else:
                 if word[i]==ch:
-                    stack.append(word[i])
-                    stack=stack[::-1]
-                    return "".join(stack)+"".join(word[i+1:])
+                    return word
                 else:
                     stack.append(word[i])
         return word
