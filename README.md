@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/sainandanreddy17/LEETCODE/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/sainandanreddy17/LEETCODE/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/sainandanreddy17/LEETCODE/tree/master/0844-backspace-string-compare) |
+| [1021-remove-outermost-parentheses](https://github.com/sainandanreddy17/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/sainandanreddy17/LEETCODE/tree/master/1108-defanging-an-ip-address) |
 | [1208-get-equal-substrings-within-budget](https://github.com/sainandanreddy17/LEETCODE/tree/master/1208-get-equal-substrings-within-budget) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sainandanreddy17/LEETCODE/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -277,5 +278,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/sainandanreddy17/LEETCODE/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/sainandanreddy17/LEETCODE/tree/master/0234-palindrome-linked-list) |
 | [0844-backspace-string-compare](https://github.com/sainandanreddy17/LEETCODE/tree/master/0844-backspace-string-compare) |
+| [1021-remove-outermost-parentheses](https://github.com/sainandanreddy17/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/sainandanreddy17/LEETCODE/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/sainandanreddy17/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
