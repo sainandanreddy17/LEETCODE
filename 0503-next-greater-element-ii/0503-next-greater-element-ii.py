@@ -4,14 +4,26 @@ class Solution(object):
         :type nums: List[int]
         :rtype: List[int]
         """
-        n=len(nums)
-        st=[]
-        nge=[-1]*n
-        for i in range(2*n-1,-1,-1):
-            while st and st[-1]<=nums[i%n]:
-                st.pop()
-            if i<n:
-                if st:
-                    nge[i]=st[-1]
-            st.append(nums[i%n])
-        return nge
+        stack = []
+        d = {}
+
+        for i in range(len(nums)*2):
+            index = i%len(nums)
+            while stack and nums[index]>nums[stack[-1]]:
+                t = stack.pop()
+                d[t] = nums[index]
+
+            stack.append(index)
+
+        while stack:
+            if stack[-1] not in d:
+                t = stack.pop()
+                d[t]=-1
+            else:
+                stack.pop()
+
+        res = []
+        for i in range(len(nums)):
+            res.append(d[i])
+
+        return res
