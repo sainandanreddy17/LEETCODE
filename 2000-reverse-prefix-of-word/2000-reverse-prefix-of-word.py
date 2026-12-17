@@ -5,16 +5,12 @@ class Solution(object):
         :type ch: str
         :rtype: str
         """
-        stack=[]
-        
+        if word[0]==ch:
+            return word
+        word.split()
         for i in range(len(word)):
-            if stack and word[i]==ch:
-                stack.append(word[i])
-                stack=stack[::-1]
-                return "".join(stack)+"".join(word[i+1:])
-            else:
-                if word[i]==ch:
-                    return word
-                else:
-                    stack.append(word[i])
+            
+            if word[i]==ch:
+                return "".join(word[i::-1])+"".join(word[i+1:])
         return word
+        
