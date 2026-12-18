@@ -3,13 +3,13 @@ class Solution:
         st=[]
         ans=0
         for i in range(len(height)):
-            while st and height[st[-1]]<=height[i]:
-                pge=st.pop()
+            while st and height[i] > height[st[-1]]:
+                curr=height[st.pop()]
                 if not st:
                     break
-                nge=st[-1]
-                width=i-nge-1
-                h=min(height[nge],height[i])-height[pge]
+                
+                width=i-st[-1]-1
+                h=min(height[st[-1]],height[i])-curr
                 ans+=h*width
             st.append(i)
         return ans
