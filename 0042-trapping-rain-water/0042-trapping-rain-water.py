@@ -1,22 +1,15 @@
-class Solution(object):
+class Solution:
     def trap(self, height):
-        """
-        :type height: List[int]
-        :rtype: int
-        """
-        lmax=[]
-        rmax=[]
-        trap=[]
-        maxi=0
-        for i in height:
-            maxi=max(maxi,i)
-            lmax.append(maxi)
-        maxi=0
-        for i in range(len(height)-1,-1,-1):
-            maxi=max(maxi,height[i])
-            rmax.append(maxi)
-        rmax.reverse()
+        st=[]
+        ans=0
         for i in range(len(height)):
-            mini=min(lmax[i],rmax[i])
-            trap.append(abs(height[i]-mini))
-        return sum(trap)
+            while st and height[st[-1]]<=height[i]:
+                pge=st.pop()
+                if not st:
+                    break
+                nge=st[-1]
+                width=i-nge-1
+                h=min(height[nge],height[i])-height[pge]
+                ans+=h*width
+            st.append(i)
+        return ans
