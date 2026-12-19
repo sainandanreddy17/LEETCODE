@@ -325,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/sainandanreddy17/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
+| [0404-sum-of-left-leaves](https://github.com/sainandanreddy17/LEETCODE/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/sainandanreddy17/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
+| [0404-sum-of-left-leaves](https://github.com/sainandanreddy17/LEETCODE/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
@@ -339,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/sainandanreddy17/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
+| [0404-sum-of-left-leaves](https://github.com/sainandanreddy17/LEETCODE/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
 |  |
@@ -350,4 +353,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/sainandanreddy17/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
+| [0404-sum-of-left-leaves](https://github.com/sainandanreddy17/LEETCODE/tree/master/0404-sum-of-left-leaves) |
 <!---LeetCode Topics End-->
