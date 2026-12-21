@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/sainandanreddy17/LEETCODE/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/sainandanreddy17/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/sainandanreddy17/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/sainandanreddy17/LEETCODE/tree/master/1208-get-equal-substrings-within-budget) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/sainandanreddy17/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/sainandanreddy17/LEETCODE/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/sainandanreddy17/LEETCODE/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/sainandanreddy17/LEETCODE/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/0189-rotate-array) |
 ## Quicksort
 |  |
@@ -355,4 +357,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/sainandanreddy17/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
 | [0404-sum-of-left-leaves](https://github.com/sainandanreddy17/LEETCODE/tree/master/0404-sum-of-left-leaves) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/sainandanreddy17/LEETCODE/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
