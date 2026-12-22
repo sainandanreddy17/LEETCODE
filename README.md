@@ -338,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/sainandanreddy17/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
+| [0207-course-schedule](https://github.com/sainandanreddy17/LEETCODE/tree/master/0207-course-schedule) |
 | [0404-sum-of-left-leaves](https://github.com/sainandanreddy17/LEETCODE/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
@@ -358,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/sainandanreddy17/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
+| [0207-course-schedule](https://github.com/sainandanreddy17/LEETCODE/tree/master/0207-course-schedule) |
 | [0404-sum-of-left-leaves](https://github.com/sainandanreddy17/LEETCODE/tree/master/0404-sum-of-left-leaves) |
 ## Newton's Method
 |  |
@@ -366,6 +368,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/sainandanreddy17/LEETCODE/tree/master/0207-course-schedule) |
 | [1791-find-center-of-star-graph](https://github.com/sainandanreddy17/LEETCODE/tree/master/1791-find-center-of-star-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/sainandanreddy17/LEETCODE/tree/master/3898-find-the-degree-of-each-vertex) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/sainandanreddy17/LEETCODE/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/sainandanreddy17/LEETCODE/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
