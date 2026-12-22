@@ -12,7 +12,7 @@ class Solution(object):
                 return 
             if grid[i][j]!='1':
                 return 
-            grid[i][j]=0
+            grid[i][j]='0'
 
             dfs(i-1,j)
             dfs(i+1,j)
