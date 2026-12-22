@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/sainandanreddy17/LEETCODE/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/sainandanreddy17/LEETCODE/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/sainandanreddy17/LEETCODE/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/sainandanreddy17/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/sainandanreddy17/LEETCODE/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/sainandanreddy17/LEETCODE/tree/master/0238-product-of-array-except-self) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/sainandanreddy17/LEETCODE/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/sainandanreddy17/LEETCODE/tree/master/0733-flood-fill) |
 | [1672-richest-customer-wealth](https://github.com/sainandanreddy17/LEETCODE/tree/master/1672-richest-customer-wealth) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/sainandanreddy17/LEETCODE/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -340,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/sainandanreddy17/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/sainandanreddy17/LEETCODE/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/sainandanreddy17/LEETCODE/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/sainandanreddy17/LEETCODE/tree/master/0210-course-schedule-ii) |
 | [0404-sum-of-left-leaves](https://github.com/sainandanreddy17/LEETCODE/tree/master/0404-sum-of-left-leaves) |
@@ -364,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/sainandanreddy17/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/sainandanreddy17/LEETCODE/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/sainandanreddy17/LEETCODE/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/sainandanreddy17/LEETCODE/tree/master/0210-course-schedule-ii) |
 | [0404-sum-of-left-leaves](https://github.com/sainandanreddy17/LEETCODE/tree/master/0404-sum-of-left-leaves) |
@@ -399,4 +403,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/sainandanreddy17/LEETCODE/tree/master/0802-find-eventual-safe-states) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/sainandanreddy17/LEETCODE/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
