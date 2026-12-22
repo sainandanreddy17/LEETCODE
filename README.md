@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/sainandanreddy17/LEETCODE/tree/master/0503-next-greater-element-ii) |
 | [0605-can-place-flowers](https://github.com/sainandanreddy17/LEETCODE/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/sainandanreddy17/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
+| [0695-max-area-of-island](https://github.com/sainandanreddy17/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0724-find-pivot-index](https://github.com/sainandanreddy17/LEETCODE/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/sainandanreddy17/LEETCODE/tree/master/0733-flood-fill) |
 | [0904-fruit-into-baskets](https://github.com/sainandanreddy17/LEETCODE/tree/master/0904-fruit-into-baskets) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/sainandanreddy17/LEETCODE/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/sainandanreddy17/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/sainandanreddy17/LEETCODE/tree/master/0733-flood-fill) |
 | [1672-richest-customer-wealth](https://github.com/sainandanreddy17/LEETCODE/tree/master/1672-richest-customer-wealth) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/sainandanreddy17/LEETCODE/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -347,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/sainandanreddy17/LEETCODE/tree/master/0210-course-schedule-ii) |
 | [0404-sum-of-left-leaves](https://github.com/sainandanreddy17/LEETCODE/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
+| [0695-max-area-of-island](https://github.com/sainandanreddy17/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/sainandanreddy17/LEETCODE/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/sainandanreddy17/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 ## Binary Tree
@@ -371,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/sainandanreddy17/LEETCODE/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/sainandanreddy17/LEETCODE/tree/master/0210-course-schedule-ii) |
 | [0404-sum-of-left-leaves](https://github.com/sainandanreddy17/LEETCODE/tree/master/0404-sum-of-left-leaves) |
+| [0695-max-area-of-island](https://github.com/sainandanreddy17/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/sainandanreddy17/LEETCODE/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/sainandanreddy17/LEETCODE/tree/master/0802-find-eventual-safe-states) |
 ## Newton's Method
@@ -407,4 +411,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/sainandanreddy17/LEETCODE/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/sainandanreddy17/LEETCODE/tree/master/0695-max-area-of-island) |
 <!---LeetCode Topics End-->
