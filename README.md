@@ -301,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sainandanreddy17/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sainandanreddy17/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
+| [0094-binary-tree-inorder-traversal](https://github.com/sainandanreddy17/LEETCODE/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/sainandanreddy17/LEETCODE/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/sainandanreddy17/LEETCODE/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/sainandanreddy17/LEETCODE/tree/master/0234-palindrome-linked-list) |
@@ -333,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/sainandanreddy17/LEETCODE/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/sainandanreddy17/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/sainandanreddy17/LEETCODE/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/sainandanreddy17/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
@@ -355,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/sainandanreddy17/LEETCODE/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sainandanreddy17/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/sainandanreddy17/LEETCODE/tree/master/0199-binary-tree-right-side-view) |
