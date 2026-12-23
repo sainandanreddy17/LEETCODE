@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sainandanreddy17/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/sainandanreddy17/LEETCODE/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/sainandanreddy17/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sainandanreddy17/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sainandanreddy17/LEETCODE/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/sainandanreddy17/LEETCODE/tree/master/0152-maximum-product-subarray) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/sainandanreddy17/LEETCODE/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/sainandanreddy17/LEETCODE/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sainandanreddy17/LEETCODE/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/sainandanreddy17/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/sainandanreddy17/LEETCODE/tree/master/0189-rotate-array) |
 ## Quicksort
 |  |
@@ -416,4 +418,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/sainandanreddy17/LEETCODE/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/sainandanreddy17/LEETCODE/tree/master/0695-max-area-of-island) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/sainandanreddy17/LEETCODE/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
